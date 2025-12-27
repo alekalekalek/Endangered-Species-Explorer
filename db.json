@@ -1,0 +1,565 @@
+{
+  "species": [
+    {
+      "id": "1",
+      "name": "Amur Leopard",
+      "scientificName": "Panthera pardus orientalis",
+      "category": "Mammal",
+      "conservationStatus": "CR",
+      "population": "Less than 100 individuals",
+      "habitat": "Temperate forests in the Russian Far East and northeastern China",
+      "description": "The Amur leopard is a leopard subspecies native to the Primorye region of southeastern Russia and northern China. It is critically endangered, with only about 100 individuals remaining in the wild. This beautiful big cat is adapted to cold climates and has a thick coat that changes color with the seasons.",
+      "threats": [
+        "Habitat loss due to logging and development",
+        "Poaching for fur and bones",
+        "Prey depletion",
+        "Human-wildlife conflict"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=800&q=80&fit=crop&crop=center",
+      "habitatLocations": [
+        {
+          "name": "Russian Far East",
+          "coordinates": {
+            "lat": 45.0,
+            "lng": 135.0
+          },
+          "region": "Asia"
+        },
+        {
+          "name": "Northeastern China",
+          "coordinates": {
+            "lat": 45.5,
+            "lng": 126.0
+          },
+          "region": "Asia"
+        }
+      ],
+      "yearAssessed": 2020
+    },
+    {
+      "id": "2",
+      "name": "Sumatran Orangutan",
+      "scientificName": "Pongo abelii",
+      "category": "Mammal",
+      "conservationStatus": "CR",
+      "population": "Approximately 14,000 individuals",
+      "habitat": "Tropical rainforests of Sumatra, Indonesia",
+      "description": "The Sumatran orangutan is one of the three species of orangutans. They are highly intelligent primates known for their tool use and complex social behaviors. These great apes are critically endangered due to habitat destruction and illegal hunting.",
+      "threats": [
+        "Deforestation for palm oil plantations",
+        "Illegal logging",
+        "Poaching",
+        "Human-wildlife conflict",
+        "Climate change"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=800&q=80&fit=crop&crop=center",
+      "habitatLocations": [
+        {
+          "name": "Sumatra, Indonesia",
+          "coordinates": {
+            "lat": -0.5897,
+            "lng": 101.3431
+          },
+          "region": "Asia"
+        }
+      ],
+      "yearAssessed": 2016
+    },
+    {
+      "id": "3",
+      "name": "Black Rhino",
+      "scientificName": "Diceros bicornis",
+      "category": "Mammal",
+      "conservationStatus": "CR",
+      "population": "Approximately 5,500 individuals",
+      "habitat": "Savannas, grasslands, and shrublands in eastern and southern Africa",
+      "description": "The black rhinoceros is a species of rhinoceros native to eastern and southern Africa. Despite its name, it is actually gray in color. Black rhinos are browsers, feeding on leaves, branches, and fruits. They are critically endangered due to poaching for their horns.",
+      "threats": [
+        "Poaching for rhino horn",
+        "Habitat loss",
+        "Human-wildlife conflict",
+        "Disease"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?w=800&q=80&fit=crop&crop=center",
+      "habitatLocations": [
+        {
+          "name": "Kenya",
+          "coordinates": {
+            "lat": -0.0236,
+            "lng": 37.9062
+          },
+          "region": "Africa"
+        },
+        {
+          "name": "South Africa",
+          "coordinates": {
+            "lat": -30.5595,
+            "lng": 22.9375
+          },
+          "region": "Africa"
+        },
+        {
+          "name": "Namibia",
+          "coordinates": {
+            "lat": -22.9576,
+            "lng": 18.4904
+          },
+          "region": "Africa"
+        }
+      ],
+      "yearAssessed": 2020
+    },
+    {
+      "id": "4",
+      "name": "Hawksbill Sea Turtle",
+      "scientificName": "Eretmochelys imbricata",
+      "category": "Reptile",
+      "conservationStatus": "CR",
+      "population": "Unknown, but declining",
+      "habitat": "Tropical and subtropical coral reefs, rocky areas, and shallow coastal waters",
+      "description": "The hawksbill sea turtle is a critically endangered sea turtle with a distinctive pointed beak and beautiful shell. They play a crucial role in maintaining the health of coral reefs by feeding on sponges. Their shells are highly valued, making them targets for illegal trade.",
+      "threats": [
+        "Illegal trade in tortoiseshell",
+        "Habitat destruction",
+        "Climate change affecting nesting beaches",
+        "Bycatch in fishing gear",
+        "Pollution"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=800&q=80&fit=crop&crop=center",
+      "habitatLocations": [
+        {
+          "name": "Caribbean Sea",
+          "coordinates": {
+            "lat": 15.0,
+            "lng": -75.0
+          },
+          "region": "Americas"
+        },
+        {
+          "name": "Great Barrier Reef",
+          "coordinates": {
+            "lat": -18.0,
+            "lng": 147.0
+          },
+          "region": "Oceania"
+        },
+        {
+          "name": "Red Sea",
+          "coordinates": {
+            "lat": 22.0,
+            "lng": 38.0
+          },
+          "region": "Asia"
+        }
+      ],
+      "yearAssessed": 2019
+    },
+    {
+      "id": "5",
+      "name": "Mountain Gorilla",
+      "scientificName": "Gorilla beringei beringei",
+      "category": "Mammal",
+      "conservationStatus": "EN",
+      "population": "Approximately 1,000 individuals",
+      "habitat": "Montane forests in the Virunga Mountains and Bwindi Impenetrable National Park",
+      "description": "The mountain gorilla is a subspecies of the eastern gorilla. They live in high-altitude forests and are known for their thick fur that helps them survive in cold temperatures. Conservation efforts have helped their population increase in recent years.",
+      "threats": [
+        "Habitat loss",
+        "Human-wildlife conflict",
+        "Disease transmission from humans",
+        "Poaching",
+        "Political instability"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=800&q=80&fit=crop&crop=center",
+      "habitatLocations": [
+        {
+          "name": "Virunga Mountains",
+          "coordinates": {
+            "lat": -1.4694,
+            "lng": 29.5400
+          },
+          "region": "Africa"
+        },
+        {
+          "name": "Bwindi Impenetrable Forest",
+          "coordinates": {
+            "lat": -1.0833,
+            "lng": 29.6667
+          },
+          "region": "Africa"
+        }
+      ],
+      "yearAssessed": 2018
+    },
+    {
+      "id": "6",
+      "name": "Giant Panda",
+      "scientificName": "Ailuropoda melanoleuca",
+      "category": "Mammal",
+      "conservationStatus": "VU",
+      "population": "Approximately 1,800 individuals",
+      "habitat": "Temperate broadleaf and mixed forests in southwestern China",
+      "description": "The giant panda is a bear native to south central China. Known for its distinctive black and white coloring, the giant panda primarily feeds on bamboo. Conservation efforts have successfully moved this species from endangered to vulnerable status.",
+      "threats": [
+        "Habitat fragmentation",
+        "Climate change affecting bamboo",
+        "Low reproductive rate",
+        "Human development"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1529107386315-e3a1b56bb612?w=800&q=80&fit=crop&crop=center",
+      "habitatLocations": [
+        {
+          "name": "Sichuan Province",
+          "coordinates": {
+            "lat": 30.5728,
+            "lng": 104.0668
+          },
+          "region": "Asia"
+        },
+        {
+          "name": "Shaanxi Province",
+          "coordinates": {
+            "lat": 34.3416,
+            "lng": 108.9398
+          },
+          "region": "Asia"
+        }
+      ],
+      "yearAssessed": 2016
+    },
+    {
+      "id": "7",
+      "name": "African Elephant",
+      "scientificName": "Loxodonta africana",
+      "category": "Mammal",
+      "conservationStatus": "EN",
+      "population": "Approximately 415,000 individuals",
+      "habitat": "Savannas, grasslands, and forests across sub-Saharan Africa",
+      "description": "The African elephant is the largest land mammal on Earth. These intelligent animals play a crucial role in their ecosystems as ecosystem engineers. They are endangered due to poaching for ivory and habitat loss.",
+      "threats": [
+        "Poaching for ivory",
+        "Habitat loss and fragmentation",
+        "Human-elephant conflict",
+        "Climate change"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1519052537078-e6302a4968d4?w=800&q=80&fit=crop&crop=center",
+      "habitatLocations": [
+        {
+          "name": "Serengeti, Tanzania",
+          "coordinates": {
+            "lat": -2.3333,
+            "lng": 34.8333
+          },
+          "region": "Africa"
+        },
+        {
+          "name": "Okavango Delta, Botswana",
+          "coordinates": {
+            "lat": -19.2667,
+            "lng": 22.7333
+          },
+          "region": "Africa"
+        },
+        {
+          "name": "Amboseli, Kenya",
+          "coordinates": {
+            "lat": -2.6531,
+            "lng": 37.2500
+          },
+          "region": "Africa"
+        }
+      ],
+      "yearAssessed": 2021
+    },
+    {
+      "id": "8",
+      "name": "Blue Whale",
+      "scientificName": "Balaenoptera musculus",
+      "category": "Mammal",
+      "conservationStatus": "EN",
+      "population": "Approximately 10,000-25,000 individuals",
+      "habitat": "All oceans except the Arctic",
+      "description": "The blue whale is the largest animal ever known to have existed. These magnificent marine mammals can grow up to 100 feet long and weigh as much as 200 tons. They are endangered due to historical whaling and ongoing threats from ship strikes and ocean noise.",
+      "threats": [
+        "Ship strikes",
+        "Ocean noise pollution",
+        "Climate change affecting prey",
+        "Entanglement in fishing gear",
+        "Ocean acidification"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&q=80&fit=crop&crop=center",
+      "habitatLocations": [
+        {
+          "name": "North Atlantic",
+          "coordinates": {
+            "lat": 40.0,
+            "lng": -40.0
+          },
+          "region": "Atlantic"
+        },
+        {
+          "name": "North Pacific",
+          "coordinates": {
+            "lat": 35.0,
+            "lng": -150.0
+          },
+          "region": "Pacific"
+        },
+        {
+          "name": "Southern Ocean",
+          "coordinates": {
+            "lat": -60.0,
+            "lng": 0.0
+          },
+          "region": "Antarctic"
+        }
+      ],
+      "yearAssessed": 2018
+    },
+    {
+      "id": "9",
+      "name": "Snow Leopard",
+      "scientificName": "Panthera uncia",
+      "category": "Mammal",
+      "conservationStatus": "VU",
+      "population": "Approximately 4,000-6,500 individuals",
+      "habitat": "Alpine and subalpine zones in Central and South Asia",
+      "description": "The snow leopard is a large cat native to the mountain ranges of Central and South Asia. Known for its beautiful thick fur and long tail, it is perfectly adapted to cold, high-altitude environments. They are elusive and difficult to study.",
+      "threats": [
+        "Poaching for fur and bones",
+        "Habitat loss",
+        "Prey depletion",
+        "Human-wildlife conflict",
+        "Climate change"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=800&q=80&fit=crop&crop=center",
+      "habitatLocations": [
+        {
+          "name": "Himalayas",
+          "coordinates": {
+            "lat": 28.0,
+            "lng": 84.0
+          },
+          "region": "Asia"
+        },
+        {
+          "name": "Altai Mountains",
+          "coordinates": {
+            "lat": 50.0,
+            "lng": 89.0
+          },
+          "region": "Asia"
+        }
+      ],
+      "yearAssessed": 2017
+    },
+    {
+      "id": "10",
+      "name": "Polar Bear",
+      "scientificName": "Ursus maritimus",
+      "category": "Mammal",
+      "conservationStatus": "VU",
+      "population": "Approximately 22,000-31,000 individuals",
+      "habitat": "Arctic sea ice, coastal areas, and islands",
+      "description": "The polar bear is the largest bear species and the largest land carnivore. They are perfectly adapted to life in the Arctic, with thick fur and a layer of blubber for insulation. Climate change is the greatest threat to their survival as it reduces sea ice habitat.",
+      "threats": [
+        "Climate change and sea ice loss",
+        "Pollution",
+        "Oil and gas development",
+        "Human-wildlife conflict",
+        "Overhunting in some areas"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1589656966895-2f190e0c91ek?w=800&q=80&fit=crop&crop=center",
+      "habitatLocations": [
+        {
+          "name": "Arctic Circle",
+          "coordinates": {
+            "lat": 70.0,
+            "lng": -100.0
+          },
+          "region": "Arctic"
+        },
+        {
+          "name": "Svalbard, Norway",
+          "coordinates": {
+            "lat": 78.0,
+            "lng": 16.0
+          },
+          "region": "Europe"
+        }
+      ],
+      "yearAssessed": 2015
+    },
+    {
+      "id": "11",
+      "name": "California Condor",
+      "scientificName": "Gymnogyps californianus",
+      "category": "Bird",
+      "conservationStatus": "CR",
+      "population": "Approximately 500 individuals (wild and captive)",
+      "habitat": "Rocky shrubland, coniferous forests, and oak savannas in California, Arizona, and Baja California",
+      "description": "The California condor is the largest North American land bird with a wingspan of up to 9.5 feet. They were nearly extinct in the 1980s but have been saved through intensive captive breeding programs. Lead poisoning remains a major threat.",
+      "threats": [
+        "Lead poisoning from ammunition",
+        "Habitat loss",
+        "Collision with power lines",
+        "Microtrash ingestion",
+        "Disease"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1444464666168-49d633b86797?w=800&q=80&fit=crop&crop=center",
+      "habitatLocations": [
+        {
+          "name": "California",
+          "coordinates": {
+            "lat": 36.0,
+            "lng": -120.0
+          },
+          "region": "Americas"
+        },
+        {
+          "name": "Arizona",
+          "coordinates": {
+            "lat": 35.0,
+            "lng": -112.0
+          },
+          "region": "Americas"
+        }
+      ],
+      "yearAssessed": 2020
+    },
+    {
+      "id": "12",
+      "name": "Javan Rhino",
+      "scientificName": "Rhinoceros sondaicus",
+      "category": "Mammal",
+      "conservationStatus": "CR",
+      "population": "Approximately 75 individuals",
+      "habitat": "Tropical lowland rainforests and grasslands in Java, Indonesia",
+      "description": "The Javan rhino is one of the rarest large mammals on Earth, with only one known population remaining in Ujung Kulon National Park. They are smaller than other Asian rhinos and have a single horn. Their population is critically low and highly vulnerable to extinction.",
+      "threats": [
+        "Extremely small population size",
+        "Habitat loss",
+        "Disease",
+        "Natural disasters",
+        "Inbreeding"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?w=800&q=80&fit=crop&crop=center",
+      "habitatLocations": [
+        {
+          "name": "Ujung Kulon National Park",
+          "coordinates": {
+            "lat": -6.7833,
+            "lng": 105.3667
+          },
+          "region": "Asia"
+        }
+      ],
+      "yearAssessed": 2020
+    },
+    {
+      "id": "13",
+      "name": "Vaquita",
+      "scientificName": "Phocoena sinus",
+      "category": "Mammal",
+      "conservationStatus": "CR",
+      "population": "Less than 20 individuals",
+      "habitat": "Shallow waters of the northern Gulf of California, Mexico",
+      "description": "The vaquita is the world's most endangered marine mammal and the smallest porpoise. They are found only in the northern Gulf of California. Their population has declined dramatically due to bycatch in illegal gillnets used to catch another endangered species, the totoaba fish.",
+      "threats": [
+        "Bycatch in illegal gillnets",
+        "Habitat degradation",
+        "Pollution",
+        "Extremely small population size"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&q=80&fit=crop&crop=center",
+      "habitatLocations": [
+        {
+          "name": "Gulf of California",
+          "coordinates": {
+            "lat": 31.0,
+            "lng": -114.5
+          },
+          "region": "Americas"
+        }
+      ],
+      "yearAssessed": 2017
+    },
+    {
+      "id": "14",
+      "name": "Siberian Tiger",
+      "scientificName": "Panthera tigris altaica",
+      "category": "Mammal",
+      "conservationStatus": "EN",
+      "population": "Approximately 500 individuals",
+      "habitat": "Temperate forests in the Russian Far East and northeastern China",
+      "description": "The Siberian tiger, also known as the Amur tiger, is the largest cat species in the world. They are adapted to cold climates with thick fur and a layer of fat. Conservation efforts have helped stabilize their population, but they remain endangered.",
+      "threats": [
+        "Poaching",
+        "Habitat loss and fragmentation",
+        "Prey depletion",
+        "Human-wildlife conflict"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1534567110289-21b8130b95c4?w=800&q=80&fit=crop&crop=center",
+      "habitatLocations": [
+        {
+          "name": "Russian Far East",
+          "coordinates": {
+            "lat": 45.0,
+            "lng": 135.0
+          },
+          "region": "Asia"
+        },
+        {
+          "name": "Northeastern China",
+          "coordinates": {
+            "lat": 45.5,
+            "lng": 126.0
+          },
+          "region": "Asia"
+        }
+      ],
+      "yearAssessed": 2015
+    },
+    {
+      "id": "15",
+      "name": "African Wild Dog",
+      "scientificName": "Lycaon pictus",
+      "category": "Mammal",
+      "conservationStatus": "EN",
+      "population": "Approximately 6,600 individuals",
+      "habitat": "Savannas, grasslands, and open woodlands in sub-Saharan Africa",
+      "description": "The African wild dog, also known as the painted dog, is a highly social and efficient predator. They live in packs and have a unique hunting strategy. Their population has declined dramatically due to habitat loss, human persecution, and disease.",
+      "threats": [
+        "Habitat fragmentation",
+        "Human persecution",
+        "Disease transmission from domestic dogs",
+        "Prey depletion",
+        "Road accidents"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1519052537078-e6302a4968d4?w=800&q=80&fit=crop&crop=center",
+      "habitatLocations": [
+        {
+          "name": "Okavango Delta",
+          "coordinates": {
+            "lat": -19.2667,
+            "lng": 22.7333
+          },
+          "region": "Africa"
+        },
+        {
+          "name": "Serengeti",
+          "coordinates": {
+            "lat": -2.3333,
+            "lng": 34.8333
+          },
+          "region": "Africa"
+        }
+      ],
+      "yearAssessed": 2020
+    }
+  ]
+}
+
+
+
+
